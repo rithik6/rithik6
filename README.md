@@ -222,40 +222,6 @@ Resume / Job Description
 
 ---
 
-### ❤️ Heart Attack Risk Prediction
-
-**Machine learning classification using healthcare data**
-
-- Data cleaning and preprocessing
-- Missing-value handling and feature engineering
-- Categorical feature encoding
-- Logistic Regression, Decision Tree,
-  and Random Forest model comparison
-- Exploratory visualizations
-
-**Stack:** Python, Pandas, Scikit-learn,
-Matplotlib, Seaborn
-
-[![Source Code](https://img.shields.io/badge/Explore-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/rithik6/heart-attack-risk-prediction)
-
-<details>
-<summary><b>View model comparison details</b></summary>
-
-<br/>
-
-Models evaluated:
-
-1. Logistic Regression
-2. Decision Tree
-3. Random Forest
-
-Random Forest recorded the highest
-accuracy among the tested models at 56%.
-
-This was an exploratory machine learning
-project, not a clinical diagnostic tool.
-
-</details>
 ### 📈 Profit Forecasting with ARIMA, SARIMA and LSTM
 
 **Time-series forecasting on 2 million sales records**
@@ -291,7 +257,46 @@ on this dataset.
 Based on Sirisha et al., IEEE Access, 2022.
 
 </details>
+
 ---
+
+### ❤️ Heart Attack Risk Prediction
+
+**Machine learning classification using healthcare data**
+
+- Data cleaning and preprocessing
+- Missing-value handling and feature engineering
+- Categorical feature encoding
+- Logistic Regression, Decision Tree,
+  and Random Forest model comparison
+- Exploratory visualizations
+
+**Stack:** Python, Pandas, Scikit-learn,
+Matplotlib, Seaborn
+
+[![Source Code](https://img.shields.io/badge/Explore-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/rithik6/heart-attack-risk-prediction)
+
+<details>
+<summary><b>View model comparison details</b></summary>
+
+<br/>
+
+Models evaluated:
+
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+
+Random Forest recorded the highest
+accuracy among the tested models at 56%.
+
+This was an exploratory machine learning
+project, not a clinical diagnostic tool.
+
+</details>
+
+---
+
 ### 🛠️ Smart Maintenance Operations & SLA Management
 
 **Power BI and PostgreSQL portfolio case study for maintenance operations**
@@ -317,21 +322,20 @@ The project analyses 540 maintenance tickets across 24 equipment assets and 12 t
 
 Key Power BI dashboard pages:
 
-1. Maintenance Operations Overview  
-2. Equipment Performance & SLA Analysis  
+1. Maintenance Operations Overview
+2. Equipment Performance & SLA Analysis
 
 Key KPIs:
 
-- Total Tickets: 540  
-- Open Tickets: 22  
-- Overdue Tickets: 13  
-- SLA Compliance: 61.78%  
-- Mean Time to Repair: 16.95 hours  
+- Total Tickets: 540
+- Open Tickets: 22
+- Overdue Tickets: 13
+- SLA Compliance: 61.78%
+- Mean Time to Repair: 16.95 hours
 
 </details>
 
 ---
-
 ## 🧠 Engineering Principles
 
 <details>
