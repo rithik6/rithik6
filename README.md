@@ -256,7 +256,41 @@ This was an exploratory machine learning
 project, not a clinical diagnostic tool.
 
 </details>
+### 📈 Profit Forecasting with ARIMA, SARIMA and LSTM
 
+**Time-series forecasting on 2 million sales records**
+
+- Reproduced a published IEEE Access study
+  on a different, larger dataset
+- Monthly aggregation of 2M transactions
+- ADF and KPSS stationarity tests
+- ACF/PACF-based ARIMA and SARIMA tuning
+- 12-month sliding-window LSTM
+- Five-year (60-month) forecasts
+
+**Stack:** Python, Pandas, Statsmodels,
+TensorFlow/Keras, Scikit-learn, Matplotlib
+
+[![Source Code](https://img.shields.io/badge/Explore-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/rithik6/profit-forecasting-time-series)
+
+<details>
+<summary><b>View model comparison details</b></summary>
+
+<br/>
+
+Models evaluated on a 14-month hold-out test set:
+
+1. ARIMA(2,1,2): 1.62% MAPE
+2. SARIMA(2,1,4)(0,1,1)12: 1.31% MAPE
+3. LSTM: 1.86% MAPE
+
+SARIMA performed best. The original paper
+found LSTM best, so the ranking changed
+on this dataset.
+
+Based on Sirisha et al., IEEE Access, 2022.
+
+</details>
 ---
 ### 🛠️ Smart Maintenance Operations & SLA Management
 
